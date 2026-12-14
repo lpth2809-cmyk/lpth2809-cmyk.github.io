@@ -1,12 +1,12 @@
 {
   "source": "Classo-Source-Push-20260725/dist",
-  "indexSha256": "fbf51340fedab3f100d3bc22d76ec1112081060d77cbd9b5c3652773000da867",
+  "indexSha256": "d9a389ffd15d5452be59467212fb464f7968d49ed5c96ad0e701bbcce8deddb4",
   "verifiedFiles": [
     "apple-touch-icon.png",
     "assets/cat-cafe-pc/cat-cafe-room.webp",
     "assets/cat-cafe-pc/cat-cafe-summary.webp",
-    "assets/index-BDVl_ZSu.css",
-    "assets/index-DhC5jc_v.js",
+    "assets/index-DWrraM8Q.css",
+    "assets/index-WfW_0_A-.js",
     "classo-icon-source.png",
     "favicon-32.png",
     "icon-192.png",
@@ -17,5 +17,5 @@
     "sw.js",
     "workbox-2fbc6a65.js"
   ],
-  "generatedAt": "2026-11-11T16:08:50.977Z"
+  "generatedAt": "2026-12-14T05:04:21.541Z"
 }
